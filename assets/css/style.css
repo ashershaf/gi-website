@@ -776,3 +776,21 @@ html[dir="rtl"] .guide-lead { font-family: 'Assistant', sans-serif; font-style: 
 .card-link { color: var(--coral-deep); font-weight: 600; text-decoration: none; }
 .card-link:hover { text-decoration: underline; }
 @media (prefers-color-scheme: dark) { .card-link { color: var(--coral-soft); } }
+
+/* Patient guides: steps list, food table, IBS diagram */
+.guide-causes { max-width: 640px; margin: 24px auto 8px; }
+.post-body .guide-steps { margin: 4px 0 18px; padding-inline-start: 1.4em; }
+.post-body .guide-steps li { margin-bottom: 0.3em; }
+.guide-steps li::marker { color: var(--coral-deep); font-weight: 700; }
+.guide-table-wrap { overflow-x: auto; border-radius: 12px; border: 1px solid var(--line); background: var(--card-bg); }
+.guide-table { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.5; }
+.guide-table th { text-align: start; padding: 10px 14px; font-weight: 700; color: var(--teal-900); background: #f3e6c6; }
+.guide-table th + th { background: var(--teal-tint); }
+.guide-table td { padding: 9px 14px; border-top: 1px solid var(--line); vertical-align: top; width: 50%; }
+.guide-table tbody tr:nth-child(even) td { background: rgba(12, 55, 51, 0.035); }
+.post-body p.guide-living { margin-top: 1.4em; }
+@media (prefers-color-scheme: dark) {
+  .guide-table th { background: #3a311c; }
+  .guide-table tbody tr:nth-child(even) td { background: rgba(255, 255, 255, 0.04); }
+}
+@media (max-width: 640px) { .guide-table { font-size: 15px; } .guide-table th, .guide-table td { padding: 8px 10px; } }
