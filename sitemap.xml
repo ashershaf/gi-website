@@ -140,4 +140,18 @@
     <xhtml:link rel="alternate" hreflang="he" href="https://drshafrir.com/he/post-pain-three-diagnoses.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://drshafrir.com/en/post-pain-three-diagnoses.html"/>
   </url>
+  <url>
+    <loc>https://drshafrir.com/he/accessibility.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://drshafrir.com/he/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drshafrir.com/en/accessibility.html"/>
+  </url>
+  <url>
+    <loc>https://drshafrir.com/en/accessibility.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://drshafrir.com/he/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drshafrir.com/en/accessibility.html"/>
+  </url>
 </urlset>

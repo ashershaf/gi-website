@@ -795,3 +795,16 @@ html[dir="rtl"] .guide-lead { font-family: 'Assistant', sans-serif; font-style: 
   .guide-table tbody tr:nth-child(even) td { background: rgba(255, 255, 255, 0.04); }
 }
 @media (max-width: 640px) { .guide-table { font-size: 15px; } .guide-table th, .guide-table td { padding: 8px 10px; } }
+
+/* ---------- Accessibility: statement link and contrast ---------- */
+footer .footer-links { margin-top: 18px; font-size: 14.5px; }
+footer .footer-links a { color: #fbfaf5; text-decoration: underline; text-underline-offset: 3px; }
+.post-body h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.15; margin-bottom: 12px; }
+.pub-badge { background: var(--coral-deep); }
+.post-body a.btn-solid, .post-body a.btn-solid:hover { color: #fff; text-decoration: none; }
+.field input, .field textarea { border-color: #7d8f8c; }
+@media (prefers-color-scheme: dark) {
+  footer, .skip-link { background: var(--night); }
+  .lang-switch { color: #a9d6cc !important; }
+  .pub-link, .back-link, .post-body a:not(.btn) { color: #7cc7b9; }
+}
