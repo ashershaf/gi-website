@@ -57,6 +57,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://drshafrir.com/en/post-ibs.html"/>
   </url>
   <url>
+    <loc>https://drshafrir.com/he/post-ibd.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://drshafrir.com/he/post-ibd.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drshafrir.com/en/post-ibd.html"/>
+  </url>
+  <url>
     <loc>https://drshafrir.com/he/post-pain-three-diagnoses.html</loc>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
@@ -118,6 +125,13 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="he" href="https://drshafrir.com/he/post-ibs.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://drshafrir.com/en/post-ibs.html"/>
+  </url>
+  <url>
+    <loc>https://drshafrir.com/en/post-ibd.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="he" href="https://drshafrir.com/he/post-ibd.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drshafrir.com/en/post-ibd.html"/>
   </url>
   <url>
     <loc>https://drshafrir.com/en/post-pain-three-diagnoses.html</loc>

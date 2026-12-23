@@ -779,6 +779,7 @@ html[dir="rtl"] .guide-lead { font-family: 'Assistant', sans-serif; font-style: 
 
 /* Patient guides: steps list, food table, IBS diagram */
 .guide-causes { max-width: 640px; margin: 24px auto 8px; }
+.guide-wide { margin: 24px 0 16px; padding: 8px; }
 .post-body .guide-steps { margin: 4px 0 18px; padding-inline-start: 1.4em; }
 .post-body .guide-steps li { margin-bottom: 0.3em; }
 .guide-steps li::marker { color: var(--coral-deep); font-weight: 700; }
