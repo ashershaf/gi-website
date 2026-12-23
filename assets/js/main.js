@@ -130,3 +130,15 @@
   }, { threshold: 0.15 });
   items.forEach(function (el) { io.observe(el); });
 })();
+
+/* Marquee pause / resume */
+(function () {
+  var strip = document.getElementById('marquee');
+  var btn = document.getElementById('marqueeToggle');
+  if (!strip || !btn) return;
+  btn.hidden = false;
+  btn.addEventListener('click', function () {
+    var paused = strip.classList.toggle('paused');
+    btn.textContent = btn.getAttribute(paused ? 'data-play' : 'data-pause');
+  });
+})();

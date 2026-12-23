@@ -808,3 +808,15 @@ footer .footer-links a { color: #fbfaf5; text-decoration: underline; text-underl
   .lang-switch { color: #a9d6cc !important; }
   .pub-link, .back-link, .post-body a:not(.btn) { color: #7cc7b9; }
 }
+
+/* Marquee pause button */
+.marquee.paused .marquee-track { animation-play-state: paused; }
+.marquee-toggle {
+  display: block; margin: 14px auto 0; padding: 8px 18px; min-height: 40px;
+  border: 1.5px solid #1a0d07; border-radius: 999px; background: transparent; color: #1a0d07;
+  font: 600 14px/1.4 'Assistant', 'Inter', sans-serif; cursor: pointer;
+}
+.marquee-toggle[hidden] { display: none; }
+.marquee-toggle:hover { background: rgba(26, 13, 7, 0.1); }
+.marquee-toggle:focus-visible { outline-color: #1a0d07; }
+@media (prefers-reduced-motion: reduce) { .marquee-toggle { display: none; } }
