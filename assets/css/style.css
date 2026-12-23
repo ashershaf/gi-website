@@ -484,7 +484,7 @@ html[dir="rtl"] .pub-title { font-family: 'Assistant', serif; }
   align-items: start;
 }
 @media (max-width: 860px) { .contact-wrap { grid-template-columns: 1fr; gap: 40px; } }
-.contact-copy h2 { font-size: clamp(26px, 4vw, 34px); margin-top: 12px; }
+.contact-copy h1 { font-size: clamp(26px, 4vw, 34px); margin-top: 12px; }
 .contact-copy p { color: var(--ink-soft); margin-top: 16px; }
 .contact-list { list-style: none; padding: 0; margin: 28px 0 0; display: flex; flex-direction: column; gap: 14px; }
 .contact-list li { display: flex; gap: 12px; align-items: flex-start; font-size: 15px; color: var(--ink-soft); }
